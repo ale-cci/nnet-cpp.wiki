@@ -1,7 +1,7 @@
 # Welcome to the nnet-cpp wiki!
 
 ### Set Up:
-Try to include the directory
+After the installation, include the library in your project with:
 ```
 #include "nnet-cpp/nnet"
 ```
@@ -12,15 +12,16 @@ Declare a custom neural network:
 NeuralNetwork network;
 network.allocate(NOF_INPUTS, NOF_OUTPUTS, NOF_HIDDEN_LAYERS, 4, 2);
 ```
-Feed forward the input:
+Input should be a vector of **NOF_INPUTS** cells of type **float**.  
+You can feed forward the input vector with:
 ``` 
 float* output = network.feed_forward(input);
 ```
-Train:
+Update the weights with, so when the next input will be feed forwarded, the output result will be closer to the expected output :
 ```
 network.train(input, expected_output);
 ```
-Loading & save to file: 
+Loading & save the neural network weights to file: 
 ```
 network.load("filepath.nnet");
 network.save("filepath.nnet");
