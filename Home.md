@@ -50,25 +50,25 @@ int main() {
 
 ### 2. class NeuralNetwork
 
-\ \ 2.1 \ NeuralNetwork::allocate
+  2.1 NeuralNetwork::allocate
 
-\ \ 2.2 \ NeuralNetwork::feed\_forward
+  2.2 NeuralNetwork::feed\_forward
 
-\ \ 2.3 \ NeuralNetwork::load
+  2.3 NeuralNetwork::load
 
-\ \ 2.4 \ NeuralNetwork::save
+  2.4 NeuralNetwork::save
 
 ### 3. class Layer (Docs Working Progress...)
 
-\ \ 3.1 \ Layer::init
+  3.1 Layer::init
 
-\ \ 3.2 \ Layer::feed\_forward
+  3.2 Layer::feed\_forward
 
-\ \ 3.3 \ Layer::train
+  3.3 Layer::train
 
-\ \ 3.4 \ Layer::save
+  3.4 Layer::save
 
-\ \ 3.5 \ Layer::load
+  3.5 Layer::load
 
 ---
 
