@@ -1,18 +1,18 @@
 # Welcome to the nnet-cpp wiki!
 
-### Getting Started:
-
-* Clone this repository
-* Include the library
-* Ready to go!
-
+### Install the library:
+```
+git clone https://github.com/ale-cci/nnet-cpp
+cd nnet-cpp
+make install
+```
 
 ### Basic Working Example:
 
 
 ```
 #include <iostream>
-#include "nnet-cpp/nnet"
+#include <nnet-cpp/nnet>
 
 const int NOF_INPUTS = 2;
 const int NOF_OUTPUTS = 1;
