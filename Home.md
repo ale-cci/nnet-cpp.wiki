@@ -7,6 +7,11 @@ cd nnet-cpp
 sudo make install
 ```
 
+### Uninstall the library
+```
+sudo make uninstall
+```
+
 ### Basic Working Example:
 
 
