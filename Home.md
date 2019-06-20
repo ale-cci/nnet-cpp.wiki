@@ -2,15 +2,15 @@
 
 ### Install the library:
 ```
-git clone https://github.com/ale-cci/nnet-cpp ~/nnet-cpp
-cd ~/nnet-cpp 
-sudo make install
+$ git clone https://github.com/ale-cci/nnet-cpp ~/nnet-cpp
+$ cd ~/nnet-cpp 
+$ sudo make install
 ```
 
 ### Uninstall the library
 ```
-cd ~/nnet-cpp
-sudo make uninstall
+$ cd ~/nnet-cpp
+$ sudo make uninstall
 ```
 
 ### Basic Working Example:
