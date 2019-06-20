@@ -4,7 +4,7 @@
 ```
 git clone https://github.com/ale-cci/nnet-cpp
 cd nnet-cpp
-make install
+sudo make install
 ```
 
 ### Basic Working Example:
